@@ -76,5 +76,11 @@ _Ordinary data save (when engine is turned off)_
 `set_wrk=<value>`
 > value is integer type  
 
+## Radio output button simulation
+
+`whl=<volatage>+<resistance>`
+> voltage range 0/50 (50 is 5.0V )
+> resistance range 0/255 (255 steps)
+
 
 _Nulls the trip data and moves traveled distance (divided by 100) to "work distance"_
