@@ -1,26 +1,26 @@
 
 # ArduinoMid Components 
 
-5 pcs   - 5.1V Zener Diode 
-4 pcs   - 1N4007 Diode (or other rectifier diode)
-7 pcs   - 10K 	Ohm Resistor 
-2 pcs   - 20K 	Ohm Resistor 
-3 pcs   - 5.1k 	Ohm  Resistor 
-5 pcs   - 150	Ohm Resistor (in scheme are 100R)
-7 pcs   - 4.7K	Ohm  Resistor 
-1 pcs   - 1	Ohm  Resistor 
-2 pcs   - 220	Ohm  Resistor 
-1 pcs   - LM7808 Linear Voltage Regulator
-2 pcs   - 47uF 	Capacitor (from 24uF to 50 uF)
-1 pcs   - 33uF	Capacitor (from 24uF to 50 uF)
-3 pcs   - 33pF	Capacitor (from 22pF to 50 pF)
-1 pcs   - 680uf 	Capacitor (from 400uf to 5000uf)
-2 pcs   - SIP Read relay
-2 pcs   - 40 Pin 2.54 mm Single Row Female Pin Header
-10 pcs  - Single Row 40Pin 2.54mm Round Male Pin Header
-200cm   - 1.27mm Spacing Pitch 40 Way 40Pin Dupont Flat
-[T6963](#t6963-lcd)   - Graphic LCD [supported] or other character type 
-1 pcs   -  8Pin Socket DIP IC
+* 5 pcs   - 5.1V Zener Diode 
+* 4 pcs   - 1N4007 Diode (or other rectifier diode)
+* 7 pcs   - 10K 	Ohm Resistor 
+* 2 pcs   - 20K 	Ohm Resistor 
+* 3 pcs   - 5.1k 	Ohm  Resistor 
+* 5 pcs   - 150	Ohm Resistor (in scheme are 100R)
+* 7 pcs   - 4.7K	Ohm  Resistor 
+* 1 pcs   - 1	Ohm  Resistor 
+* 2 pcs   - 220	Ohm  Resistor 
+* 1 pcs   - LM7808 Linear Voltage Regulator
+* 2 pcs   - 47uF 	Capacitor (from 24uF to 50 uF)
+* 1 pcs   - 33uF	Capacitor (from 24uF to 50 uF)
+* 3 pcs   - 33pF	Capacitor (from 22pF to 50 pF)
+* 1 pcs   - 680uf 	Capacitor (from 400uf to 5000uf)
+* 2 pcs   - SIP Read relay
+* 2 pcs   - 40 Pin 2.54 mm Single Row Female Pin Header
+* 10 pcs  - Single Row 40Pin 2.54mm Round Male Pin Header
+* 200cm   - 1.27mm Spacing Pitch 40 Way 40Pin Dupont Flat
+* [T6963](#t6963-lcd)   - Graphic LCD [supported] or other character type 
+* 1 pcs   -  8Pin Socket DIP IC
 
 # Extras
 
@@ -51,4 +51,4 @@ may variate from MCP41050 (50k) to MCP41100 (100k)._
 ### T6963 LCD
 
 In order to fit screen in car you need to trim bottom edges.
-!(images/t6963-trim-edge.png)[trimmedT6968]
+![Trimmed lcd](images/t6963-trim-edge.png)
