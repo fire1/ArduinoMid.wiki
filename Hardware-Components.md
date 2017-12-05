@@ -1,6 +1,3 @@
-
-# ArduinoMid Components 
-
 * 5 pcs   - 5.1V Zener Diode 
 * 4 pcs   - 1N4007 Diode (or other rectifier diode)
 * 7 pcs   - 10K 	Ohm Resistor 
