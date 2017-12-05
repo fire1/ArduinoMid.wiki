@@ -5,7 +5,7 @@ This project is rebuild of on-board computer for Vauxhall/Opel vehicles
 In this project is used Mega2560 RV3 board.
 The project sourcecode is based on Internet published information!
 
-**BY USING THIS SOFTWARE, YOU ARE AGREEING TO BE BOUND BY THE FOLLOWING APPLE TERMS:**
+**BY USING THIS SOFTWARE, YOU ARE AGREEING TO BE BOUND BY THE FOLLOWING TERMS:**
 * MIT license agreement
 * Authors of the project are not responsible for any kind and damages!
 
