@@ -41,7 +41,7 @@ _ArduinoMID supports analog remote control. Since car audio variants are
 many and there is no common communication protocol, analog remote control 
 may variate from MCP41050 (50k) to MCP41100 (100k)._
 
-**Tested devices**
+**Tested devices:**
 * Sony XPlod is recommended MCP41050 [ Tested ]
 
 
