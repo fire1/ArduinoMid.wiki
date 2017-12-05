@@ -6,7 +6,7 @@ The features described in this page are for version 1.5
 
 
 
-## Basic EEPROM data
+## Basic EEP ROM data
 
 #### Changes default fuel consumption
 `bnz=<value>`
