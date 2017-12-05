@@ -50,5 +50,5 @@ may variate from MCP41050 (50k) to MCP41100 (100k)._
 
 ### T6963 LCD
 
-In order to fit screen in car you need to trim bottom edges.
+In order to fit this type of screen in dashboard, you need to trim bottom edges.
 ![Trimmed lcd](images/t6963-trim-edge.png)
