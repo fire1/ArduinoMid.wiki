@@ -1,5 +1,12 @@
 
-TODO...
+## Soldering
+
+When starting assembly begin with smallest components, 
+like resistors in diodes and continue with bigger
+
+Some of components needs to be skipped (like patch diode
+
+
 
 
 ## Verify voltages  
