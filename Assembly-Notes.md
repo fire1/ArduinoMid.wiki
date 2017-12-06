@@ -2,9 +2,9 @@
 ## Soldering
 
 When starting assembly begin with smallest components, 
-like resistors in diodes and continue with bigger
+like resistors and  diodes and continue with bigger
 
-Some of components needs to be skipped (like patch diode
+Some of components needs to be skipped (D6 like patch diode).
 
 
 
