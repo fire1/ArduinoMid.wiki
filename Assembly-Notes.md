@@ -24,6 +24,7 @@ _Those voltages are maximum  values.
 ## Mounting in car 
 
 **This is highly recommended mounting place for ArduinoMid!!!**
+
 The compartment behind that panel
 ![Trimmed lcd](images/amid-place.png)
 
