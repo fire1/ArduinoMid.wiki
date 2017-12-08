@@ -2,14 +2,13 @@
 
 Thous are shortcuts implemented in ArduinoMid
 
-
 **Zeroing consumption / Trip data**
 
 * Hold Brake pedal and  turn key to ignition, you have 2 sec. to press ">R" (reset) key.
 * Hold ">R" and press break pedal
 * Hold ">R" and press "0" button on steering wheel
 
-**Zeroing some of "Trip Records" **
+**Zeroing some of "Trip Records"**
 
 * At "Trip Records" menu press together ">S" + ">R", it will appear ">" cursor for pointing selection of trip.
 * Use ">S" button to navigate between trips.
