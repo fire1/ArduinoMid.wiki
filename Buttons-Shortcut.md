@@ -9,7 +9,7 @@ Thous are shortcuts implemented in ArduinoMid
 * Hold ">R" and press break pedal
 * Hold ">R" and press "0" button on steering wheel
 
-**Zeroing some of the trips**
+**Zeroing some of "Trip Records" **
 
 * At "Trip Records" menu press together ">S" + ">R", it will appear ">" cursor for pointing selection of trip.
 * Use ">S" button to navigate between trips.
