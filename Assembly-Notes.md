@@ -21,3 +21,13 @@ _Those voltages are maximum  values.
  resistors and Zener diodes, without any capacitors._
  
 
+## Mounting in car 
+
+**This is highly recommended mounting place for ArduinoMid!!!**
+The compartment behind that panel
+![Trimmed lcd](images/amid-place.png)
+
+_Stock MID connector can be easily moved from top  compartment to lower._
+
+
+
