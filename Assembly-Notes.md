@@ -25,7 +25,7 @@ _Those voltages are maximum  values.
 
 **This is highly recommended mounting place for ArduinoMid!!!**
 
-The compartment behind that panel
+The compartment behind this panel
 ![Trimmed lcd](images/amid-place.png)
 
 _Stock MID connector can be easily moved from top  compartment to lower._
