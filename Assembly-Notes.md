@@ -4,8 +4,8 @@
 When starting assembly begin with smallest components, 
 like resistors and  diodes and continue with bigger
 
-Some of components needs to be skipped (D6 like patch diode).
-Also for manufactured version from EasyEDA SKIP 33pf capacitors (C1,C2,C3).
+* Some of components needs to be skipped (D6 like patch diode).
+* Also for manufactured version from EasyEDA SKIP 33pf capacitors (C1,C2,C3).
 
 
 
