@@ -20,6 +20,8 @@ _Those voltages are maximum  values.
  _Best practise is to make this test after soldering 
  resistors and Zener diodes, without any capacitors._
  
+**Isolate USB with electrical tape**
+![Trimmed lcd](images/amid-1.jpg)
 
 ## Mounting in car 
 
