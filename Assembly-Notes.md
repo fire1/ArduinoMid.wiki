@@ -35,7 +35,7 @@ _Stock MID connector can be easily moved from top  compartment to lower._
 ### Fitting 240x64 in central console
 
 In order to fit this huge display in top small compartment, you need to trim 
-bottom edges of LCD.
+bottom edges of the LCD.
 
 ![Trimming1](images/mount-display-trim-1-1.jpg)
 
