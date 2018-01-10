@@ -36,7 +36,7 @@ _Stock MID connector can be easily moved from top  compartment to lower._
 
 In order to fit this huge display in top small compartment, you need to trim 
 bottom edges of the LCD.
-
+_Be careful not to cut some of PCB display traces_
 ![Trimming1](images/mount-display-trim-1-1.jpg)
 
 
