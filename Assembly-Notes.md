@@ -11,7 +11,7 @@ like resistors and  diodes and continue with bigger
 
 ## Verify voltages  
 
-![Trimmed lcd](images/voltage-references.png)
+![Voltages](images/voltage-references.png)
 _Those voltages are maximum  values.
  The voltage tolerance is 0.6V_
  
@@ -25,12 +25,23 @@ _Those voltages are maximum  values.
 
 ## Mounting in car 
 
-**This is highly recommended mounting place for ArduinoMid!!!**
+### This is highly recommended mounting place for ArduinoMid!!!
 
-The compartment behind this panel
-![Trimmed lcd](images/amid-place.png)
+The compartment behind this panel have easy access for future add-ons
+![Compartment](images/amid-place.png)
 
 _Stock MID connector can be easily moved from top  compartment to lower._
 
+### Fitting 240x64 in central console
+
+In order to fit this huge display in top small compartment, you need to trim 
+bottom edges of LCD.
+
+![Trimming1](images/mount-display-trim-1-1.jpg)
+![Trimming2](images/mount-display-trim-1-2.jpg)
+
+Also for more better sticking to the hole trim 
+
+![Trimming3](images/mount-display-trim-2-1.jpg)
 
 
