@@ -5,6 +5,7 @@ This project is rebuild of on-board computer for Vauxhall/Opel vehicles
 In this project is used Mega2560 RV3 board.
 The project sourcecode is based on Internet published information!
 
+![Trimmed lcd](images/amid-main.jpg)
 
 
 **BY USING THIS SOFTWARE, YOU ARE AGREEING TO BE BOUND BY THE FOLLOWING TERMS:**
