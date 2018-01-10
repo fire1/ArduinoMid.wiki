@@ -41,7 +41,7 @@ bottom edges of LCD.
 
 
 Also for more better sticking into central console display hole, 
-trim the stuck display stand.
+trim the factory display stand.
 
 ![Trimming3](images/mount-display-trim-2-1.jpg)
 
