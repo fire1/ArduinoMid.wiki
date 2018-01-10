@@ -38,9 +38,10 @@ In order to fit this huge display in top small compartment, you need to trim
 bottom edges of LCD.
 
 ![Trimming1](images/mount-display-trim-1-1.jpg)
-![Trimming2](images/mount-display-trim-1-2.jpg)
 
-Also for more better sticking to the hole trim 
+
+Also for more better sticking into central console display hole, 
+trim the stuck display stand.
 
 ![Trimming3](images/mount-display-trim-2-1.jpg)
 
