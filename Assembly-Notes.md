@@ -19,7 +19,7 @@ like resistors and  diodes and continue with bigger
 resistors and Zener diodes, without any capacitors.
 * Components marked with cross needs to be **skipped**
 * Isolate Arduino Mega 2560 USB with electrical tape 
-* Temperature sensor U3 must be installed into passenger compartment, not over the PCB. (use headphones shielded wire)
+* Temperature sensor U3 must be installed into passenger compartment, not over the PCB. (use earphones  shielded wire)
  
  
  
