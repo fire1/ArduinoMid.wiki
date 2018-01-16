@@ -17,11 +17,11 @@ like resistors and  diodes and continue with bigger
 * When measuring voltages PCB need to be disconnected from everything_
 * Best practise is to make this test after soldering 
 resistors and Zener diodes, without any capacitors.
-* Components marked with cross needs to be skipped
+* Components marked with cross needs to be **skipped**
+* Isolate Arduino Mega 2560 USB with electrical tape 
  
  
  
-**Isolate USB with electrical tape**
 ![Trimmed lcd](images/amid-1.jpg)
 
 ## Mounting in car 
