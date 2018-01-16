@@ -12,13 +12,14 @@ like resistors and  diodes and continue with bigger
 ## Verify voltages  
 
 ![Voltages](images/voltage-references.png)
-_Those voltages are maximum  values.
- The voltage tolerance is 0.6V_
+* Those voltages are maximum  values.
+* The voltage tolerance is 0.6V
+* When measuring voltages PCB need to be disconnected from everything_
+* Best practise is to make this test after soldering 
+resistors and Zener diodes, without any capacitors.
+* Components marked with cross needs to be skipped
  
- _When measuring voltages PCB need to be disconnected from everything_
  
- _Best practise is to make this test after soldering 
- resistors and Zener diodes, without any capacitors._
  
 **Isolate USB with electrical tape**
 ![Trimmed lcd](images/amid-1.jpg)
