@@ -18,8 +18,10 @@ like resistors and  diodes and continue with bigger
 * Best practise is to make this test after soldering 
 resistors and Zener diodes, without any capacitors.
 * Components marked with cross needs to be **skipped**
+* Temperature sensor U3 must be installed into passenger compartment, not over the PCB. 
+(use earphones  shielded wire)
 * Isolate Arduino Mega 2560 USB with electrical tape 
-* Temperature sensor U3 must be installed into passenger compartment, not over the PCB. (use earphones  shielded wire)
+ 
  
  
  
