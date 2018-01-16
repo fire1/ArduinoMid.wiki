@@ -14,11 +14,12 @@ like resistors and  diodes and continue with bigger
 ![Voltages](images/voltage-references.png)
 * Those voltages are maximum  values.
 * The voltage tolerance is 0.6V
-* When measuring voltages PCB need to be disconnected from everything_
+* When measuring voltages PCB need to be disconnected from everything
 * Best practise is to make this test after soldering 
 resistors and Zener diodes, without any capacitors.
 * Components marked with cross needs to be **skipped**
 * Isolate Arduino Mega 2560 USB with electrical tape 
+* Temperature sensor U3 must be installed into passenger compartment, not over the PCB.
  
  
  
