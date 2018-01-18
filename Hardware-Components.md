@@ -45,7 +45,7 @@ may variate from MCP41050 (50k) to MCP41100 (100k)._
 * Sony XPlod is recommended MCP41050 [ Tested ]
 
 
-### T6963 LCD
+### T6963 LCD 240x64 5.2" 
 
-In order to fit this type of screen in dashboard, you need to trim bottom edges.
+* In order to fit this type of screen in dashboard, you need to trim bottom edges.
 ![Trimmed lcd](images/t6963-trim-edge.png)
