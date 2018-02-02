@@ -1,6 +1,6 @@
 
 
-![ArduinoMid](https://raw.githubusercontent.com/wiki/fire1/ArduinoMid/images/ic_launcher.png)This project is rebuild of on-board computer for Vauxhall/Opel vehicles 
+![ArduinoMid](https://raw.githubusercontent.com/wiki/fire1/ArduinoMid/images/ic_launcher.png) This project is rebuild of on-board computer for Vauxhall/Opel vehicles 
  made  between 2000/2004 with gray(32 pin) MID plug.
 In this project is used Mega2560 RV3 board.
 The project sourcecode is based on Internet published information!
