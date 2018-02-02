@@ -16,7 +16,7 @@
 * 2 pcs   - 40 Pin 2.54 mm Single Row Female Pin Header
 * 10 pcs  - Single Row 40Pin 2.54mm Round Male Pin Header
 * 200cm   - 1.27mm Spacing Pitch 40 Way 40Pin Dupont Flat
-* [T6963](#t6963-lcd)   - Graphic LCD [supported] or other character type 
+* [T6963](#T6963-LCD-240x64-5.2")   - Graphic LCD [supported] or other character type 
 * 1 pcs   -  8Pin Socket DIP IC
 
 # Extras
@@ -49,3 +49,5 @@ may variate from MCP41050 (50k) to MCP41100 (100k)._
 
 * In order to fit this type of screen in dashboard, you need to trim bottom edges.
 ![Trimmed lcd](images/t6963-trim-edge.png)
+
+Recommended display: [White 240x64 Graphic LCD](https://www.ebay.com/itm/White-240x64-24064-Dots-Graphic-LCD-Module-Display-w-T6963-Controller-w-Tutorial/290998512246?hash=item43c0dcea76:g:QrUAAOxy3zNSjrpj)
