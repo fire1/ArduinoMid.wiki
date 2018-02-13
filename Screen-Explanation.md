@@ -1,9 +1,9 @@
 
-EepRom class provides аn additional option of changing collected data through Serial Monitor.
-
-The features described in this page are for version 1.5
+Basic explanation of the information displayed on the screen
 ***
 
+## Icon information
+![Trimmed lcd](images/icon-map.png)
 
 
 ## Home Screen
