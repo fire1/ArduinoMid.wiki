@@ -1,7 +1,9 @@
 
 EepRom class provides аn additional option of changing collected data through Serial Monitor.
 
-The features described in this page are for version 1.5
+* The features described in this page are for version 1.5+
+* Use 115200 boud rate for Serial Monitor
+
 ***
 
 
