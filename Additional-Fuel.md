@@ -10,7 +10,9 @@ _This page explains how to connect Arduino MID to additional fuel line like LPG 
 # Software intervention
 **Hacking communication with switch**
 ![LPG switch](images/lpg-switch.jpg)
-If you have this switch ... probably will be possible to connect LPG ECU to ArduinoMid.
+If you have similar switch ... 
+probably will be possible to connect additional fuel system to ArduinoMid.
+
 
 **STEP 1**
 
