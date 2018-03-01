@@ -30,14 +30,13 @@ The project sourcecode is based on Internet published information!
 ## Manufacturer PCB
    
    _HIGHLY RECOMMENDED_
+
+   ![Trimmed lcd](images/mid-pcb.png)
    
-   * [PCB Shield Development Beta version](https://easyeda.com/fire1.a.zaprianov/MID2-a3445ff633e5483aa7c6525f325a687a)
+   * [BUY PCB Shield ](https://easyeda.com/order?id=30ce8d56b0bf459cac2606b5fba63216&drcErrors=21&layers=2&width=99.1&height=54.1&version=5.1.3)
+   
+## Other links
    
    * [LCD Connections](https://easyeda.com/fire1.a.zaprianov/MID_LCD_240x64-eee21a1e00ac4a4da848eed4253e9cf7)
-
-        
-**How to purchase**
-
-Open latest MID_PCB_V1.* version and then press "Gerber Output" 
-
-![purchase](images/purchase.png)
+   
+   * [PCB Shield Development](https://easyeda.com/fire1.a.zaprianov/MID2-a3445ff633e5483aa7c6525f325a687a)
