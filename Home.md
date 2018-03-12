@@ -33,7 +33,7 @@ The project sourcecode is based on Internet published information!
 
    ![Trimmed lcd](images/mid-pcb.png)
    
-   * [BUY PCB Shield ](https://easyeda.com/order?id=30ce8d56b0bf459cac2606b5fba63216&drcErrors=21&layers=2&width=99.1&height=54.1&version=5.1.3)
+   * [BUY PCB Shield ](https://jlcpcb.com/quote/eda?eadLink=2&uuid=4a83a4ba1fad40838f8534ae98515a76)
    
 ## Other links
    
