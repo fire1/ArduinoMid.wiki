@@ -33,7 +33,7 @@ The project sourcecode is based on Internet published information!
 
    ![Trimmed lcd](images/mid-pcb.png)
    
-   * [BUY PCB Shield ](https://jlcpcb.com/quote/eda?eadLink=2&uuid=4a83a4ba1fad40838f8534ae98515a76)
+   * [BUY ArduinoMid ](https://jlcpcb.com/quote/eda?eadLink=2&uuid=4a83a4ba1fad40838f8534ae98515a76)
    
 ## Other links
    
