@@ -31,7 +31,7 @@ The project sourcecode is based on Internet published information!
    
    _HIGHLY RECOMMENDED_
 
-   ![Trimmed lcd](images/mid-pcb.png)
+   ![Trimmed lcd](images/pcb-preview.png)
    
    * [BUY ArduinoMid ](https://jlcpcb.com/quote/eda?eadLink=2&uuid=4a83a4ba1fad40838f8534ae98515a76)
    
