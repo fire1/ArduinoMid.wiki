@@ -33,9 +33,13 @@ The project sourcecode is based on Internet published information!
 
    ![Trimmed lcd](images/pcb-preview.png)
    
-   * [BUY ArduinoMid ](https://jlcpcb.com/quote/eda?eadLink=2&uuid=4a83a4ba1fad40838f8534ae98515a76)
+   * [BUY ARDUINO MID PCB ](https://jlcpcb.com/quote/eda?eadLink=2&uuid=4a83a4ba1fad40838f8534ae98515a76)
    
-## Other links
+   
+   
+   
+   
+## Other Develop links
    
    * [LCD Connections](https://easyeda.com/fire1.a.zaprianov/MID_LCD_240x64-eee21a1e00ac4a4da848eed4253e9cf7)
    
