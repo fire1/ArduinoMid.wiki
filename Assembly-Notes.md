@@ -11,27 +11,42 @@ like resistors and  diodes and continue with bigger
 
 ## Verify voltages  
 
-![Trimmed lcd](images/voltage-references.png)
-* Green dot is before brown (todo error fix)
-_Those voltages are maximum  values.
- The voltage tolerance is 0.6V_
+![Voltages](images/voltage-references.png)
+* Those voltages are maximum  values.
+* The voltage tolerance is 0.6V
+* When measuring voltages PCB need to be disconnected from everything
+* Best practise is to make this test after soldering 
+resistors and Zener diodes, without any capacitors.
+* Components marked with cross needs to be **skipped**
+* Temperature sensor U3 must be installed into passenger compartment, not over the PCB. 
+(use earphones  shielded wire)
+* Isolate Arduino Mega 2560 USB with electrical tape 
+* Keep capacitor's legs short as possible!
  
- _When measuring voltages PCB need to be disconnected from everything_
  
- _Best practise is to make this test after soldering 
- resistors and Zener diodes, without any capacitors._
  
-**Isolate USB with electrical tape**
 ![Trimmed lcd](images/amid-1.jpg)
 
 ## Mounting in car 
 
-**This is highly recommended mounting place for ArduinoMid!!!**
+### This is highly recommended mounting place for ArduinoMid!!!
 
-The compartment behind this panel
-![Trimmed lcd](images/amid-place.png)
+The compartment behind this panel have easy access for future add-ons
+![Compartment](images/amid-place.png)
 
 _Stock MID connector can be easily moved from top  compartment to lower._
 
+### Fitting 240x64 in central console
+
+In order to fit this huge display in top small compartment, you need to trim 
+bottom edges of the LCD.
+_Be careful not to cut some of PCB display traces_
+![Trimming1](images/mount-display-trim-1-1.jpg)
+
+
+Also for more better sticking into central console display hole, 
+trim the factory display stand.
+
+![Trimming3](images/mount-display-trim-2-1.jpg)
 
 
