@@ -12,6 +12,7 @@ like resistors and  diodes and continue with bigger
 ## Verify voltages  
 
 ![Trimmed lcd](images/voltage-references.png)
+* Green dot is before brown (todo error fix)
 _Those voltages are maximum  values.
  The voltage tolerance is 0.6V_
  
