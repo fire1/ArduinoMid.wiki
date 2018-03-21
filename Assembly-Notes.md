@@ -12,7 +12,7 @@ like resistors and  diodes and continue with bigger
 ## Verify voltages  
 
 ![Voltages](images/voltage-references.png)
-* Green dot is before brown (todo error fix)
+
 * Those voltages are maximum  values.
 * The voltage tolerance is 0.6V
 * When measuring voltages PCB need to be disconnected from everything
