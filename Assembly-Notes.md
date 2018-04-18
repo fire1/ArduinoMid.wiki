@@ -17,7 +17,7 @@ like resistors and  diodes and continue with bigger
 * The voltage tolerance is 0.6V
 * When measuring voltages PCB need to be disconnected from everything
 * Best practise is to make this test after soldering 
-resistors and Zener diodes, without any capacitors.
+resistors and zener diodes, without any capacitors.
 * Components marked with cross needs to be **skipped**
 * Temperature sensor U3 must be installed into passenger compartment, not over the PCB. 
 (use earphones  shielded wire)
@@ -41,7 +41,8 @@ _Stock MID connector can be easily moved from top  compartment to lower._
 
 In order to fit this huge display in top small compartment, you need to trim 
 bottom edges of the LCD.
-_Be careful not to cut some of PCB display traces_
+* Don't ever,  ever, ever use hot glue around display!!! - Impossible things happens
+* Be careful not to cut some of PCB display traces - Remove only copper area
 ![Trimming1](images/mount-display-trim-1-1.jpg)
 
 
