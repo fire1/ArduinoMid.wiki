@@ -50,7 +50,7 @@ _So please donate to the project to make new cool stuff!_
 
 
    
-## Other Develop links
+## Other Developer links
    
    * [LCD Connections](https://easyeda.com/fire1.a.zaprianov/MID_LCD_240x64-eee21a1e00ac4a4da848eed4253e9cf7)
    
