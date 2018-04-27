@@ -40,9 +40,15 @@ The project sourcecode is based on Internet published information!
 _Don't have any time to build some pieces, since all my time goes to development of new stuff/futures for the project._
 
 _So please donate to the project to make new cool stuff!_
-   
+
+
 ### [Donate!](https://paypal.me/AngelZaprianov)
-   
+
+
+
+
+
+
    
 ## Other Develop links
    
