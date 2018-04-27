@@ -37,10 +37,11 @@ The project sourcecode is based on Internet published information!
    
    * [BUY ARDUINO MID PCB ](https://jlcpcb.com/quote/eda?eadLink=2&uuid=5a5251aabc3b4df98043575c4ca12edf&scode=A)
 
-Don't have any time to build some pieces, since all my time goes to development of new stuff/futures for the project
-So please donate to the project to make new cool stuff!
+_Don't have any time to build some pieces, since all my time goes to development of new stuff/futures for the project._
+
+_So please donate to the project to make new cool stuff!_
    
-# [Donate!](https://paypal.me/AngelZaprianov)
+### [Donate!](https://paypal.me/AngelZaprianov)
    
    
 ## Other Develop links
