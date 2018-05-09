@@ -44,6 +44,11 @@ _So please donate to the project to make new cool stuff!_
 
 ### [Donate!](https://paypal.me/AngelZaprianov)
 
+By donating to the project will help to develop bug futures like:
+* An Android app. - For updating and managing the firmware from the cloud.
+* Simple graphical "Navy". - By using an Android application is possible to feed ArduinoMid to display "on screen directions" for better navigation experience.
+
+  
 
 
 
