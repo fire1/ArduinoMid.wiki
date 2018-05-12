@@ -1,5 +1,6 @@
 
-* Multi screen support. For now 16x2 and 240x64.
+* Multi screen support. For now 16x2 and 240x64 (5V/12V back light).
+* Multi language support.
 * Engine RPMs.
 * Vehicle speed in KMh RPMs.
 * Display back-light works with dashboard lighting.
