@@ -7,6 +7,7 @@ The project sourcecode is based on Internet published information!
 
 ![Trimmed lcd](images/amid-main.jpg)
 
+[Video preview](https://youtu.be/pb8cM6x39OU)
 
 **BY USING THIS SOFTWARE, YOU ARE AGREEING TO BE BOUND BY THE FOLLOWING TERMS:**
 * MIT license agreement
@@ -24,9 +25,9 @@ The project sourcecode is based on Internet published information!
 
    _NOT RECOMMENDED_
    
-   * [Donwload printable PCB layers](https://github.com/fire1/ArduinoMid/raw/master/PCB/amid-pcb.pdf)
+   * [Download printable PCB layers](https://github.com/fire1/ArduinoMid/raw/master/PCB/amid-pcb.pdf)
    
-   * [Donwload component outlines](https://github.com/fire1/ArduinoMid/raw/master/PCB/amid-e.pdf)   
+   * [Download component outlines](https://github.com/fire1/ArduinoMid/raw/master/PCB/amid-e.pdf)   
    
    
 ## Manufacturer PCB
