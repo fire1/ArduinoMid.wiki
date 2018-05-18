@@ -19,10 +19,11 @@
 * [T6963](#T6963-LCD-240x64)   - Graphic LCD [supported] or other character type 
 * 1 pcs   -  8Pin Socket DIP IC
 
-## DOM 
+
+
 
 |№	|Name	        |Pcs|   Scheme name                     |
--------------------------------------------------------------
+|---|---------------|---|-----------------------------------|
 |1	|Arduino	    | 1 |   MEGA2560                        |	
 |2	|LM7808	        | 1 |   U1                              |
 |3	|1R	            | 1 |   R2                              |
