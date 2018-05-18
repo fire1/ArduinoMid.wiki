@@ -67,6 +67,8 @@ This library supports the following devices :
 * DS1820
 * MAX31820
 
+Use shielded headphones wire to mount thermometer  in desired place.
+
 _Temperature sensor must be connect thru wire to somewhere outside the dashboard.
 More info at: https://github.com/milesburton/Arduino-Temperature-Control-Library_
 
