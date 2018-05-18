@@ -15,12 +15,13 @@
 * 2 pcs   - SIP Read relay
 * 2 pcs   - 40 Pin 2.54 mm Single Row Female Pin Header
 * 10 pcs  - Single Row 40Pin 2.54mm Round Male Pin Header
-* 200cm   - 1.27mm Spacing Pitch 40 Way 40Pin Dupont Flat
+* 100cm   - 1.27mm Spacing Pitch 40 Way 40Pin Dupont Flat
 * [T6963](#T6963-LCD-240x64)   - Graphic LCD [supported] or other character type 
 * 1 pcs   -  8Pin Socket DIP IC
 
 
-
+## Dom component export: 
+_Components exported from PCB scheme_ 
 
 |№	|Name	        |Pcs|   Scheme name                     |
 |---|---------------|---|-----------------------------------|
@@ -34,7 +35,7 @@
 |10	|47uF	        | 2 |   C4,C5                           |
 |11	|5.2K	        | 2 |   R10,R11                         |
 |12	|100R	        | 6 |   R12,R13,R16,R17,R18,R29         |
-|13	|10k	        | 6 |   R14,R15,R25,R30,R31,R34,R4,R6   |
+|13	|10k	        | 8 |   R14,R15,R25,R30,R31,R34,R4,R6   |
 |14	|DS18B20+	    | 1 |   U3                              |
 |15	|SIP-1A05	    | 2 |   K1,K2                           |
 |16	|4.7k	        | 3 |   R19,R21,R26                     |
@@ -45,12 +46,12 @@
 |21	|220R	        | 1 |   R22                             |
 |22	|2k	            | 2 |   R23,R24                         |
 |23	|Pin-Header	    | 1 |   J1                              |
-|24	|MID-pinDeader  | 1 |   P1                              |
+|24	|MID-pin Header | 1 |   P1                              |
 |25	|680uF+         | 1 |   C7                              |
 |26	|1N4733A	    | 5 |   D10,D5,D8,D9,D3                 |
 |27	|0R	            | 2 |   R27,R28                         |
 |28	|100nF	        | 1 |   C8                              |
-|29	|BUZZERPTH	    | 1 |   SG1                             |
+|29	|BUZZER 	    | 1 |   SG1                             |
 |30	|150R	        | 1 |   R32                             |
 |31	|1000uf	        | 2 |   C9,C10                          |
 |32	|100uf	        | 1 |   100uf                           |
