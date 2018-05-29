@@ -36,7 +36,7 @@ The project sourcecode is based on Internet published information!
 
    ![Trimmed lcd](images/pcb-preview.png)
    
-   * [BUY ARDUINO MID PCB ](https://jlcpcb.com/quote/eda?eadLink=2&uuid=95359aa68f4b4440ac8bbbf2dfd3f0ff&scode=A)
+   * [BUY ARDUINO MID PCB ](https://jlcpcb.com/quote/eda?eadLink=2&uuid=ba4c8c46d3454cd5973aafb095212e52)
 
 _Don't have any time to build some pieces, since all my time goes to development of new stuff/futures for the project._
 
