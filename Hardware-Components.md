@@ -32,15 +32,14 @@ _Components exported from PCB scheme_
 |5	|20K	        | 3 |   R1,R3,R33                       | |
 |8	|4.7K	        | 4 |   R5,R7,R8,R9                     | |
 |9	|33pF	        | 3 |   C2,C3,C1                        | |
-|10	|33uF(47uF)     | 2 |   C4,C5                           | |
+|10	|33uF(47uF)     | 3 |   C4,C5,C6                        |[33uF 16V](https://store.comet.bg/download-file.php?id=10106)  |
 |11	|5.1K	        | 2 |   R10,R11                         | |
 |12	|100R	        | 7 |   R12,R13,R16,R17,R18,R29,R32     | |
 |13	|10k	        | 8 |   R14,R15,R25,R30,R31,R34,R4,R6   | |
 |14	|DS18B20+	    | 1 |   U3                              | |
 |15	|SIP-1A05(MD-5) | 2 |   K1,K2,K3                        |[Read-Relay](https://store.comet.bg/download-file.php?id=556)  | 
 |16	|4.7k	        | 3 |   R19,R21,R26                     | |
-|17	|5.2k	        | 1 |   R20                             | |
-|18	|33uF	        | 1 |   C6                              |[33uF 16V](https://store.comet.bg/download-file.php?id=10106)  | 
+|17	|5.2k	        | 1 |   R20                             | | 
 |19	|Pin-Header	    | 1 |   P3                              | |
 |20	|MPC41050	    | 1 |   U2                              | |
 |21	|220R	        | 1 |   R22                             | |
