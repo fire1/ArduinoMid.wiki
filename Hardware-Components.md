@@ -28,16 +28,16 @@ _Components exported from PCB scheme_
 |1	|Arduino	    | 1 |   MEGA2560                        |	
 |2	|LM7808	        | 1 |   U1                              |
 |3	|1R	            | 1 |   R2                              |
-|4	|1N4004	        | 4 |   D1,D2,D6,D7                     |
+|4	|1N4007	        | 4 |   D1,D2,D6,D7                     |
 |5	|20K	        | 3 |   R1,R3,R33                       |
 |8	|4.7K	        | 4 |   R5,R7,R8,R9                     |
 |9	|33pF	        | 3 |   C2,C3,C1                        |
-|10	|47uF	        | 2 |   C4,C5                           |
+|10	|33uF	        | 2 |   C4,C5                           |
 |11	|5.1K	        | 2 |   R10,R11                         |
 |12	|100R	        | 7 |   R12,R13,R16,R17,R18,R29,R32     |
 |13	|10k	        | 8 |   R14,R15,R25,R30,R31,R34,R4,R6   |
 |14	|DS18B20+	    | 1 |   U3                              |
-|15	|SIP-1A05	    | 2 |   K1,K2                           |
+|15	|SIP-1A05(MD-5) | 2 |   K1,K2                           |
 |16	|4.7k	        | 3 |   R19,R21,R26                     |
 |17	|5.2k	        | 1 |   R20                             |
 |18	|33uF	        | 1 |   C6                              |
@@ -48,7 +48,7 @@ _Components exported from PCB scheme_
 |23	|Pin-Header	    | 1 |   J1                              |
 |24	|MID-pin Header | 1 |   P1                              |
 |25	|680uF+         | 1 |   C7                              |
-|26	|1N4733A	    | 5 |   D10,D5,D8,D9,D3                 |
+|26	|1N4733A(1N5231)| 5 |   D10,D5,D8,D9,D3                 |
 |27	|0R	            | 2 |   R27,R28                         |
 |28	|100nF	        | 1 |   C8                              |
 |29	|BUZZER 	    | 1 |   SG1                             |
