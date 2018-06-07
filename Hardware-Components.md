@@ -34,7 +34,7 @@ _Components exported from PCB scheme_
 |9	|33pF	        | 3 |   C2,C3,C1                        |
 |10	|47uF	        | 2 |   C4,C5                           |
 |11	|5.1K	        | 2 |   R10,R11                         |
-|12	|100R	        | 6 |   R12,R13,R16,R17,R18,R29         |
+|12	|100R	        | 6 |   R12,R13,R16,R17,R18,R29,R32     |
 |13	|10k	        | 8 |   R14,R15,R25,R30,R31,R34,R4,R6   |
 |14	|DS18B20+	    | 1 |   U3                              |
 |15	|SIP-1A05	    | 2 |   K1,K2                           |
@@ -52,7 +52,6 @@ _Components exported from PCB scheme_
 |27	|0R	            | 2 |   R27,R28                         |
 |28	|100nF	        | 1 |   C8                              |
 |29	|BUZZER 	    | 1 |   SG1                             |
-|30	|150R	        | 1 |   R32                             |
 |31	|1000uf	        | 2 |   C9,C10                          |
 |32	|100uf	        | 1 |   100uf                           |
 
