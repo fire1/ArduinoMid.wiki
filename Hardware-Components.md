@@ -85,7 +85,7 @@ When making wire for LCD screen keep in mind to flip 2 by 2 wires on one of
 the side of connection. 
 
 For ArduinoMid 1.6+ 5V back-light display close JP4 and JP5
-For ArduinoMid 1.6+ 12V back-light display (with invert) close JP3 / JP6 
+For ArduinoMid 1.6+ 12V back-light display (with inverter) close JP3 / JP6 
 and solder wire between two square pads at bottom side.
 
 
