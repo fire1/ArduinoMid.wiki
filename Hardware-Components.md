@@ -10,9 +10,6 @@
 * 1 pcs   -  8Pin Socket DIP IC
 * [T6963](#T6963-LCD-240x64)   - Graphic LCD [supported] or other T6963 controller LCD 
 
-NOTE: ArduinoMid LCD socket is inverted in order to fit Arduino behind the screen.
-When making wire for LCD screen keep in mind to flip 2 by 2 wires on one of 
-the side of connection. 
 
 ## Dom component export: 
 _Components exported from PCB scheme_ 
@@ -72,6 +69,8 @@ _ArduinoMID supports analog remote control. Since car audio variants are
 many and there is no common communication protocol, analog remote control 
 may variate from MCP41050 (50k) to MCP41100 (100k)._
 
+Close JP1 to activate relay use for digital pot.
+
 **Tested devices:**
 * Sony XPlod is recommended MCP41050 [ Tested ]
 
@@ -80,5 +79,15 @@ may variate from MCP41050 (50k) to MCP41100 (100k)._
 
 * In order to fit this type of screen in dashboard, you need to trim bottom edges.
 ![Trimmed lcd](images/t6963-trim-edge.png)
+
+LCD WIRE NOTE: ArduinoMid LCD socket is inverted in order to fit Arduino behind the screen.
+When making wire for LCD screen keep in mind to flip 2 by 2 wires on one of 
+the side of connection. 
+
+For ArduinoMid 1.6+ 5V back-light display close JP4 and JP5
+For ArduinoMid 1.6+ 12V back-light display (with invert) close JP3 / JP6 
+and solder wire between two square pads at bottom side.
+
+
 
 Recommended display: [White 240x64 Graphic LCD](https://www.ebay.com/itm/White-240x64-24064-Dots-Graphic-LCD-Module-Display-w-T6963-Controller-w-Tutorial/290998512246?hash=item43c0dcea76:g:QrUAAOxy3zNSjrpj)
