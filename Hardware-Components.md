@@ -43,7 +43,7 @@ _Components exported from PCB scheme_
 |24	|1N4733A(1N5231)| 5 |   D10,D5,D8,D9,D3                 |[1N4733](https://store.comet.bg/download-file.php?id=2266)      |
 |25	|0R(jumper wire)| 2 |   R27,R28                         | |
 |26	|100nF	        | 1 |   C8                              | |
-|27	|BUZZER 	    | 1 |   SG1                             |[PB0927PQ](https://store.comet.bg/download-file.php?id=4376)    |
+|27	|BUZZER 2-5V    | 1 |   SG1                             |[PB0927PQ](https://store.comet.bg/download-file.php?id=4376)    |
 |28	|1000uf 16V+    | 2 |   C9,C10                          | |
 |29	|100uf 16V+     | 1 |   100uf                           | |
 
