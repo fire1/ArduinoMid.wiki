@@ -86,9 +86,12 @@ When making wire for LCD screen keep in mind to flip 2 by 2 wires on one of
 the side of connection. 
 
 For ArduinoMid 1.6+ 5V back-light display close JP4 and JP5
+
 For ArduinoMid 1.6+ 12V back-light display (with inverter) close JP3 / JP6 / JP7
+
 and solder wire between two square pads at bottom side.
 
-
+_12V and 5V cannot exist in one PCB_
+ 
 
 Recommended display: [White 240x64 Graphic LCD](https://www.ebay.com/itm/White-240x64-24064-Dots-Graphic-LCD-Module-Display-w-T6963-Controller-w-Tutorial/290998512246?hash=item43c0dcea76:g:QrUAAOxy3zNSjrpj)
