@@ -81,15 +81,16 @@ Close JP1 to activate relay use for digital pot.
 * In order to fit this type of screen in dashboard, you need to trim bottom edges.
 ![Trimmed lcd](images/t6963-trim-edge.png)
 
+
+
 LCD WIRE NOTE: ArduinoMid LCD socket is inverted in order to fit Arduino behind the screen.
 When making wire for LCD screen keep in mind to flip 2 by 2 wires on one of 
 the side of connection. 
 
-For ArduinoMid 1.6+ 5V back-light display close JP4 and JP5
+![WireMirror](images/wire-mirror.jpg)
 
-For ArduinoMid 1.6+ 12V back-light display (with inverter) close JP3 / JP6 / JP7
-
-and solder wire between two square pads at bottom side.
+* For ArduinoMid 1.6+ 5V back-light display close JP4 and JP5
+* For ArduinoMid 1.6+ 12V back-light display (with inverter) close JP3 / JP6 / JP7 ()solder wire between two square pads at bottom side if JP7 does not exist).
 
 _12V and 5V cannot exist in same ArduinoMid_
  
