@@ -83,9 +83,10 @@ Close JP1 to activate relay use for digital pot.
 
 
 
-LCD WIRE NOTE: ArduinoMid LCD socket is inverted in order to fit Arduino behind the screen.
-When making wire for LCD screen keep in mind to flip 2 by 2 wires on one of 
-the side of connection. 
+LCD WIRE NOTE: ArduinoMid LCD socket is inverted (mirrored) in order to fit Arduino behind the screen.
+When making wire for LCD screen keep in mind, in some cases you need to flip 
+2 by 2 wires on one of the side of connection. 
+This is how are arranged LCD pins:
 
 ![WireMirror](images/wire-mirror.jpg)
 
