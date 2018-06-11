@@ -43,7 +43,7 @@ _Components exported from PCB scheme_
 |27	|BUZZER 2-5V    | 1 |   SG1                             |[PB0927PQ](https://store.comet.bg/download-file.php?id=4376)    |
 |28	|1000uf 16V+    | 2 |   C9,C10                          | |
 |29	|100uf 16V+     | 1 |   100uf                           | |
-|30	|10k-20k        | 1 |   Potentiometer                   | |
+|30	|10k-20k        | 1 |   Trimpot/Trimmer 6mm             |[RM-065](http://www.dipmicro.com/?datasheet=RM065.pdf)|
 
 
 # Extras
