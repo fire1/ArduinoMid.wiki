@@ -91,7 +91,7 @@ This is how are arranged LCD pins:
 ![WireMirror](images/wire-mirror.jpg)
 
 * For ArduinoMid 1.6+ 5V back-light display close JP4 and JP5
-* For ArduinoMid 1.6+ 12V back-light display (with inverter) close JP3 / JP6 / JP7 ()solder wire between two square pads at bottom side if JP7 does not exist).
+* For ArduinoMid 1.6+ 12V back-light display (with inverter) close JP3 / JP6 / JP7 (solder wire between two square pads at bottom side if JP7 does not exist).
 
 _12V and 5V cannot exist in same ArduinoMid_
  
