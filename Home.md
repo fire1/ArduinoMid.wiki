@@ -16,23 +16,9 @@ The project sourcecode is based on Internet published information!
 # Extras + LCD connection diagrams
 * [Hardware Add-ons](https://easyeda.com/fire1.a.zaprianov/MID_LCD_240x64-eee21a1e00ac4a4da848eed4253e9cf7)
 
-
-# Schematics
-   _Hardware is  in development..._
-   
-
-## Printable PCB
-
-   _NOT RECOMMENDED_
-   
-   * [Download printable PCB layers](https://github.com/fire1/ArduinoMid/raw/master/PCB/amid-pcb.pdf)
-   
-   * [Download component outlines](https://github.com/fire1/ArduinoMid/raw/master/PCB/amid-e.pdf)   
-   
    
 ## Manufacturer PCB
    
-   _HIGHLY RECOMMENDED_
 
    ![Trimmed lcd](images/pcb-preview.png)
    
@@ -52,6 +38,8 @@ By donating to the project will help to develop bug futures like:
   
 
 
+# Schematics
+   * [EasyEda](https://easyeda.com/account/project?project=a3445ff633e5483aa7c6525f325a687a)
 
 
 
