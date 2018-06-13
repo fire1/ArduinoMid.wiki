@@ -17,9 +17,8 @@ The project sourcecode is based on Internet published information!
 * [Hardware Add-ons](https://easyeda.com/fire1.a.zaprianov/MID_LCD_240x64-eee21a1e00ac4a4da848eed4253e9cf7)
 
    
-## Manufacturer PCB
+# Manufacturer DIY PCB
    
-
    ![Trimmed lcd](images/pcb-preview.png)
    
    * [BUY ARDUINO MID PCB ](https://jlcpcb.com/quote/eda?eadLink=2&uuid=61c25fa117134518a5d0194ffeb8feb9)
@@ -37,11 +36,7 @@ By donating to the project will help to develop bug futures like:
 
   
 
-
-# Schematics
-   * [EasyEda](https://easyeda.com/account/project?project=a3445ff633e5483aa7c6525f325a687a)
-
-
+---------------------------------------------------
 
    
 ## Other Developer links
@@ -49,3 +44,4 @@ By donating to the project will help to develop bug futures like:
    * [LCD Connections](https://easyeda.com/fire1.a.zaprianov/MID_LCD_240x64-eee21a1e00ac4a4da848eed4253e9cf7)
    
    * [PCB Shield Development](https://easyeda.com/fire1.a.zaprianov/MID2-a3445ff633e5483aa7c6525f325a687a)
+   
