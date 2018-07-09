@@ -95,5 +95,5 @@ This is how are arranged LCD pins:
 
 _12V and 5V cannot exist in same ArduinoMid_
  
-Recommended: Optitex  LCD 12V back-light (Amber color+ inverter) - Contact me (LIMITED PCS!)
+Recommended: Optitex 240x64 LCD 12V back-light (Amber color+ inverter) - Contact me (LIMITED PCS!)
 China  display: [White 240x64 Graphic LCD](https://www.ebay.com/itm/White-240x64-24064-Dots-Graphic-LCD-Module-Display-w-T6963-Controller-w-Tutorial/290998512246?hash=item43c0dcea76:g:QrUAAOxy3zNSjrpj)
