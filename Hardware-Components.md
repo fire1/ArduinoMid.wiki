@@ -23,10 +23,10 @@ _Components exported from PCB scheme_
 |5	|20K	        | 3 |   R1,R3,R33                       | |
 |8	|4.7K	        | 7 |   R5,R7,R8,R9,R19,R21,R26         | |
 |9	|33pF	        | 3 |   C2,C3,C1                        | |
-|10	|47uF(~~33uF~~) 10V+| 3 |   C4,C5,C6                        |[33uF 16V](https://store.comet.bg/download-file.php?id=10106)  |
-|11	|5.1K	        | 3 |   R10,R11,R20                     | |
-|12	|100R	        | 7 |   R12,R13,R16,R17,R18,R29         | |
-|13 |10-50R         | 1 |   R32                             | |     |
+|10	|47uF(33uF) 10V+| 3 |   C4,C5,C6                        |[33uF 16V](https://store.comet.bg/download-file.php?id=10106)  |
+|11	|5.1K	        | 3 |   R10,R11,R20                     | | 
+|12	|100R	        | 7 |   R12,R13,R16,R17,R18,R29         | | _These resistors can variate from 50 to 400_
+|13 |10-50R         | 1 |   R32 (buzzer resistor)           | | _Test this resistor with buzzer, how will perform_    |
 |14	|10k	        | 8 |   R14,R15,R25,R30,R31,R34,R4,R6   | |
 |15	|DS18B20+	    | 1 |   U3                              | |
 |16	|SIP-1A05(MD-5) | 2 |   K1,K2,K3                        |[Read-Relay](https://store.comet.bg/download-file.php?id=556)  |  
@@ -42,7 +42,8 @@ _Components exported from PCB scheme_
 |26	|100nF	        | 1 |   C8                              | |
 |27	|BUZZER 2-5V    | 1 |   SG1                             |[PB0927PQ](https://store.comet.bg/download-file.php?id=4376)    |
 |28	|1000uf 16V+    | 2 |   C9,C10                          | |
-|29	|100uf 16V+     | 1 |   44uf/100uf    power supply      | |
+|29	|100uf 16V+     | 1 |   100uf                           | |
+|30	|10k-20k        | 1 |   Trimpot/Trimmer 6mm             |[RM-065](http://www.dipmicro.com/?datasheet=RM065.pdf)|
 
 
 # Extras
@@ -80,14 +81,19 @@ Close JP1 to activate relay use for digital pot.
 * In order to fit this type of screen in dashboard, you need to trim bottom edges.
 ![Trimmed lcd](images/t6963-trim-edge.png)
 
-LCD WIRE NOTE: ArduinoMid LCD socket is inverted in order to fit Arduino behind the screen.
-When making wire for LCD screen keep in mind to flip 2 by 2 wires on one of 
-the side of connection. 
-
-For ArduinoMid 1.6+ 5V back-light display close JP4 and JP5
-For ArduinoMid 1.6+ 12V back-light display (with inverter) close JP3 / JP6 
-and solder wire between two square pads at bottom side.
 
 
+LCD WIRE NOTE: ArduinoMid LCD socket is inverted (mirrored) in order to fit Arduino behind the screen.
+When making wire for LCD screen keep in mind, in some cases you need to flip 
+2 by 2 wires on one of the side of connection. 
+This is how are arranged LCD pins:
 
-Recommended display: [White 240x64 Graphic LCD](https://www.ebay.com/itm/White-240x64-24064-Dots-Graphic-LCD-Module-Display-w-T6963-Controller-w-Tutorial/290998512246?hash=item43c0dcea76:g:QrUAAOxy3zNSjrpj)
+![WireMirror](images/wire-mirror.jpg)
+
+* For ArduinoMid 1.6+ 5V back-light display close JP4 and JP5
+* For ArduinoMid 1.6+ 12V back-light display (with inverter) close JP3 / JP6 / JP7 (solder wire between two square pads at bottom side if JP7 does not exist).
+
+_12V and 5V cannot exist in same ArduinoMid_
+ 
+* Recommended: Optitex 240x64 LCD 12V back-light (Amber color + inverter) - Contact me (LIMITED PCS!)
+* China  display: [White 240x64 Graphic LCD](https://www.ebay.com/itm/White-240x64-24064-Dots-Graphic-LCD-Module-Display-w-T6963-Controller-w-Tutorial/290998512246?hash=item43c0dcea76:g:QrUAAOxy3zNSjrpj)

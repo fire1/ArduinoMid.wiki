@@ -16,27 +16,12 @@ The project sourcecode is based on Internet published information!
 # Extras + LCD connection diagrams
 * [Hardware Add-ons](https://easyeda.com/fire1.a.zaprianov/MID_LCD_240x64-eee21a1e00ac4a4da848eed4253e9cf7)
 
-
-# Schematics
-   _Hardware is  in development..._
    
-
-## Printable PCB
-
-   _NOT RECOMMENDED_
+# Manufacturer DIY PCB
    
-   * [Download printable PCB layers](https://github.com/fire1/ArduinoMid/raw/master/PCB/amid-pcb.pdf)
-   
-   * [Download component outlines](https://github.com/fire1/ArduinoMid/raw/master/PCB/amid-e.pdf)   
-   
-   
-## Manufacturer PCB
-   
-   _HIGHLY RECOMMENDED_
-
    ![Trimmed lcd](images/pcb-preview.png)
    
-   * [BUY ARDUINO MID PCB ](https://jlcpcb.com/quote/eda?eadLink=2&uuid=ba4c8c46d3454cd5973aafb095212e52)
+   * [BUY ARDUINO MID PCB ](https://jlcpcb.com/quote/eda?eadLink=2&uuid=77bd68b321cc4170a3e2121ba8a6103a)
 
 _Don't have any time to build some pieces, since all my time goes to development of new stuff/futures for the project._
 
@@ -51,9 +36,7 @@ By donating to the project will help to develop bug futures like:
 
   
 
-
-
-
+---------------------------------------------------
 
    
 ## Other Developer links
@@ -61,3 +44,4 @@ By donating to the project will help to develop bug futures like:
    * [LCD Connections](https://easyeda.com/fire1.a.zaprianov/MID_LCD_240x64-eee21a1e00ac4a4da848eed4253e9cf7)
    
    * [PCB Shield Development](https://easyeda.com/fire1.a.zaprianov/MID2-a3445ff633e5483aa7c6525f325a687a)
+   
