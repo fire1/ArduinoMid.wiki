@@ -23,7 +23,7 @@ _Components exported from PCB scheme_
 |5	|20K	        | 3 |   R1,R3,R33                       | |
 |8	|4.7K	        | 7 |   R5,R7,R8,R9,R19,R21,R26         | |
 |9	|33pF	        | 3 |   C2,C3,C1                        | |
-|10	|47uF(33uF) 10V+| 3 |   C4,C5,C6                        |[33uF 16V](https://store.comet.bg/download-file.php?id=10106)  |
+|10	|47uF(~~33uF~~) 10V+| 3 |   C4,C5,C6                        |[33uF 16V](https://store.comet.bg/download-file.php?id=10106)  |
 |11	|5.1K	        | 3 |   R10,R11,R20                     | |
 |12	|100R	        | 7 |   R12,R13,R16,R17,R18,R29         | |
 |13 |10-50R         | 1 |   R32                             | |     |
@@ -42,7 +42,7 @@ _Components exported from PCB scheme_
 |26	|100nF	        | 1 |   C8                              | |
 |27	|BUZZER 2-5V    | 1 |   SG1                             |[PB0927PQ](https://store.comet.bg/download-file.php?id=4376)    |
 |28	|1000uf 16V+    | 2 |   C9,C10                          | |
-|29	|100uf 16V+     | 1 |   100uf                           | |
+|29	|100uf 16V+     | 1 |   44uf/100uf    power supply      | |
 
 
 # Extras
