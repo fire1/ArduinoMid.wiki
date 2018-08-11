@@ -23,7 +23,7 @@ _Components exported from PCB scheme_
 |5	|20K	        | 3 |   R1,R3,R33                       | |
 |8	|4.7K	        | 7 |   R5,R7,R8,R9,R19,R21,R26         | |
 |9	|33pF	        | 3 |   C2,C3,C1                        | |
-|10	|47uF(33uF) 10V+| 3 |   C4,C5,C6                        |[33uF 16V](https://store.comet.bg/download-file.php?id=10106)  |
+|10	|47uF(~~33uF~~) 10V+| 3 |   C4,C5,C6                        |[33uF 16V](https://store.comet.bg/download-file.php?id=10106)  |
 |11	|5.1K	        | 3 |   R10,R11,R20                     | | 
 |12	|100R	        | 7 |   R12,R13,R16,R17,R18,R29         | | _These resistors can variate from 50 to 400_
 |13 |10-50R         | 1 |   R32 (buzzer resistor)           | | _Test this resistor with buzzer, how will perform_    |
