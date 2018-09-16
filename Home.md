@@ -9,8 +9,11 @@ The project sourcecode is based on Internet published information!
 
 [Video preview](https://youtu.be/pb8cM6x39OU)
 
+
 ## Official managing application :
-![ArduinoMid an Android app](https://vignette.wikia.nocookie.net/hayday/images/b/b7/Google_Play_Button.png/revision/latest/scale-to-width-down/640?cb=20180807092019)](https://play.google.com/store/apps/details?id=eu.fire1.arduinomid)
+[![ArduinoMid an Android app](https://vignette.wikia.nocookie.net/hayday/images/b/b7/Google_Play_Button.png/revision/latest/scale-to-width-down/640?cb=20180807092019)](https://play.google.com/store/apps/details?id=eu.fire1.arduinomid)
+
+
 
 **BY USING THIS SOFTWARE, YOU ARE AGREEING TO BE BOUND BY THE FOLLOWING TERMS:**
 * MIT license agreement
