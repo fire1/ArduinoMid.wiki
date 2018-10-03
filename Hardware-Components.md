@@ -20,7 +20,7 @@ _Components exported from PCB scheme_
 |2	|LM7808	        | 1 |   U1                              |[LM7808](https://store.comet.bg/download-file.php?id=7360)     |
 |3	|1R	            | 1 |   R2                              | |
 |4	|1N4007	        | 4 |   D1,D2,D6,D7                     |[1N4007](https://store.comet.bg/download-file.php?id=15634)    |
-|5	|20K	        | 3 |   R1,R3,R33                       | |
+|5	|20K	        | 3 |   R1,R3,R33,R35                   | |
 |8	|4.7K	        | 7 |   R5,R7,R8,R9,R19,R21,R26         | |
 |9	|33pF	        | 3 |   C2,C3,C1                        | |
 |10	|47uF(33uF) 10V+| 3 |   C4,C5,C6                        |[33uF 16V](https://store.comet.bg/download-file.php?id=10106)  |
