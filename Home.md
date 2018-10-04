@@ -1,6 +1,7 @@
 
 
 ![ArduinoMid](https://raw.githubusercontent.com/wiki/fire1/ArduinoMid/images/logo.png) 
+
 This project is rebuild of on-board computer for Vauxhall/Opel vehicles 
  made  between 2000/2004 with gray(32 pin) MID plug.
 In this project is used Mega2560 RV3 board.
