@@ -51,4 +51,7 @@ trim the factory display stand.
 
 ![Trimming3](images/mount-display-trim-2-1.jpg)
 
+To attach it to central dashboard, mounting brackets are needed:
+[See mounting brackets ](https://github.com/fire1/ArduinoMid/tree/develop/resources/holders)
+
 
