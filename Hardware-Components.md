@@ -14,7 +14,7 @@
 ## Dom component export: 
 _Components exported from PCB scheme_ 
 
-|№	|Name	        |Pcs|   Scheme name                     |   Datasheet       | 
+|№	|Name/Value   |Pcs|   Scheme name                       |   Data sheet       | 
 |---|---------------|---|-----------------------------------|--------------------|
 |1	|Arduino	    | 1 |   MEGA2560                        |	|
 |2	|LM7808	        | 1 |   U1                              |[LM7808](https://store.comet.bg/download-file.php?id=7360)     |
@@ -43,7 +43,8 @@ _Components exported from PCB scheme_
 |27	|BUZZER 2-5V    | 1 |   SG1                             |[PB0927PQ](https://store.comet.bg/download-file.php?id=4376)    |
 |28	|1000uf 16V+    | 2 |   C9,C10                          | |
 |29	|100uf 16V+     | 1 |   100uf                           | |
-|30	|10k-20k        | 1 |   Trimpot/Trimmer 6mm             |[RM-065](http://www.dipmicro.com/?datasheet=RM065.pdf)|
+|30	|10k-20k        | 1 |   Trim-pot/Trimmer 6mm            |[RM-065](http://www.dipmicro.com/?datasheet=RM065.pdf)|
+|31	|50R-100R       | 1 |   R36 (Night mode of 12V LCD)     | |
 
 
 # Extras
