@@ -12,7 +12,7 @@
 
 
 ## Dom component export: 
-_Components exported from PCB scheme_ 
+_Components  for making the PCB. OFFICIAL!_ 
 
 |№	|Name/Value   |Pcs|   Scheme name                       |   Data sheet       | 
 |---|---------------|---|-----------------------------------|--------------------|
