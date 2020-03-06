@@ -13,6 +13,8 @@ like resistors and  diodes and continue with bigger
 
 ![Voltages](images/voltage-references.png)
 
+``Dots on pin header are for putting 12v,points with voltages are places to verify voltage with multimeater.``
+
 * Those voltages are maximum  values.
 * The voltage tolerance is 0.6V
 * When measuring voltages PCB need to be disconnected from everything
